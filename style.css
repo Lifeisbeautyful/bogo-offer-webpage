@@ -1,0 +1,260 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: #fff;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/*Parent Container*/
+.bogo-container {
+  width: 462px;
+  height: 603px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.7);
+  border-radius: 10px;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  position: relative; 
+ overflow: visible
+}
+
+/* Header */
+ .bogo-header {
+ width: 343.00018310546875px;
+ height: 24px;
+ border-width: 0.9px;
+ margin-left:60.5px;
+ margin-right:60px;
+ text-align: center;
+ margin-top:39px;
+ margin-bottom:8px;
+}
+
+/* Bundle Card */
+.bundle-container {
+  width: 341px;
+  height: 74px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  margin: 11px auto;
+  padding: 10px 16px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  overflow: visible;   /*To make overflow element visible*/
+  cursor: pointer;
+  position: relative;  /* important: ribbon moves with the box */
+  z-index: 1;
+
+}
+
+.bundle-container:hover {
+  border-color: var(--accent);
+  box-shadow: 0 3px 8px rgba(255, 107, 130, 0.2);
+}
+
+.bundle-container.expanded {
+  background: #fff5f7;
+  border-color: var(--accent);
+  height: 174.11px;
+  box-shadow: 0 4px 12px rgba(255, 107, 130, 0.3);
+}
+
+/* Header row inside bundle */
+.bundle-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Radio + title + discount */
+.bundle-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bundle-info input[type="radio"] {
+  accent-color: var(--accent);
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.bundle-info h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.discount {
+  background: var(--accent);
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+/* Price Section */
+.price-group {
+  text-align: right;
+}
+
+.price-group .price {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.price-group .rprice {
+  display: block;
+  font-size: 12px;
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+/* Options Wrapper */
+.options-wrapper {
+  transition: all 0.3s ease;
+  max-height: 0;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.bundle-container.expanded .options-wrapper {
+  max-height: 280px;
+  opacity: 1;
+  overflow: hidden;
+}
+
+/* Options Table */
+.options-table {
+}
+
+.options-table td {
+  padding: 4px;
+  font-size: 12px;
+}
+
+
+:root {
+  --accent: #ff6b81;
+  --border: #d0dce5;
+}
+
+.options-table select {
+  width: 70px;
+  height: 25px;
+  font-size: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.2s ease;
+}
+
+.options-table select:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+/* Footer */
+.footer {
+  z-index: 10;
+}
+
+/* Footer-Top*/
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+/*Free Delivary*/
+.footer-top .shipping {
+ width: 89px;
+ height: 17px;
+ font-family: Inter;
+ font-weight: 500;
+ font-style: Medium;
+ font-size: 14px;
+ color: #FF6B82;
+ margin-left:59px;
+ margin-top:14.89px;
+ margin-bottom:20px;
+}
+
+/*Total Amount*/
+.total{
+ width: 124px;
+ height: 17px;
+ font-family: Inter;
+ font-weight: 500;
+ font-style: Medium;
+ font-size: 14px;
+ line-height: 100%;
+ margin-top:14.89px;
+ margin-bottom:20px;
+ margin-right:49px;
+}
+
+/*Cart Button*/
+.add-cart-btn {
+  background: #FF6B82;
+  color: #FFFFFF;
+  width: 342px;
+  height: 40px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 10px;
+  gap: 8px;
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-left:58px;
+  margin-bottom:33px;
+}
+
+/*Header Title*/
+.brand-title{
+ width: 243px;
+ height: 24px;
+ font-family: Inter;
+ font-weight: 600;
+ font-style:Bold;
+ font-size: 20px;
+ line-height: 100%;
+ letter-spacing: 0%;
+ color: #FF6B82;
+}
+
+/*Ribbon*/
+.tag-popular {
+  position:absolute;
+  top:-15px;
+  right: -2.50px;
+  width: 119px;
+  height: 26px;
+  background: #FF6B82;
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+z-index:250;
+ }
+
+.span-popular {
+ width: 97px;
+ height: 15px;
+ opacity: 1;
+ font-family: Inter;
+ font-weight: 700;
+ font-style: Bold;
+ font-size: 12px;
+ line-height: 100%;
+ letter-spacing: 0%;
+ text-align: center;
+ color: #FFFFFF;
+ padding: 15px 15px 5px 5px;
+ margin-left:2.8px;
+} 
